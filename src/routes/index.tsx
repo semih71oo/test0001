@@ -260,7 +260,7 @@ function HomePage() {
           <div className="about-copy">
             <div className="eyebrow section-eyebrow">02 / HAKKIMDA</div>
             <h2 id="about-title"><BlurText text="Merakla başladı." delay={100} blur={7} distance={18} /><br /><span className="about-title-accent"><BlurText text="Kodla devam ediyor." delay={100} blur={7} distance={18} /></span></h2>
-            <p>Ben Semih Algan. 26 Mayıs 2011’de Kırıkkale’nin Merkez ilçesinde doğdum. Yazılım geliştirmeyi seven, fikirlerini hayata geçirmekten keyif alan bir geliştiriciyim.</p>
+            <p>Ben Semih Algan. 26 Mayıs 2010’da Kırıkkale’nin Merkez ilçesinde doğdum. Yazılım geliştirmeyi seven, fikirlerini hayata geçirmekten keyif alan bir geliştiriciyim.</p>
             <p>Basketbol ve satrançla ilgileniyorum. Sahada takım ruhunu, satrançta stratejik düşünmeyi seviyorum. Aynı merakı ve çözüm odaklı bakışı yazılımlarıma da taşıyorum.</p>
             <div className="interest-tags">
               <span><Code2 size={16} /> Yazılım</span>
